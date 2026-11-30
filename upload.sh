@@ -5,5 +5,5 @@
 #echo done
 
 echo Uploading files to files.pharo OVH!...
-rsync --progress --cvs-exclude --recursive --links --times . pharoorgde@files.pharo:talks
+rsync --progress --cvs-exclude --recursive --links --times . pharoorgde@ssh.cluster023.hosting.ovh.ne:talks
 echo done
